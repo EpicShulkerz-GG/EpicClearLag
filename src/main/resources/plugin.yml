@@ -1,0 +1,34 @@
+# 🐐 EpicClearLag — The G.O.A.T Lag-Clearing Plugin
+# Version: 1.0.0.3-CL3-GV333
+# Author: Girivardhan
+# Compatibility: Spigot & Paper (1.17 → 1.21.x)
+name: EpicClearLag
+version: ${project.version}
+main: mc.girivardhan.epicclearlag.EpicClearLag
+api-version: 1.17
+author: Girivardhan
+website: https://epicshulkerz.xyz/
+
+commands:
+  tps:
+    description: Show server TPS and performance metrics
+    usage: /<command>
+    permission: epicclearlag.command.tps
+  tpsgui:
+    description: Open interactive TPS monitor GUI
+    usage: /<command>
+    permission: epicclearlag.command.tpsgui
+
+permissions:
+  epicclearlag.command.tps:
+    description: Allows using /tps
+    default: true
+  epicclearlag.command.tpsgui:
+    description: Allows using /tpsgui
+    default: true
+# 🔒 We're not adding commands yet — clean start.
+# Commands & permissions will come in next steps (e.g., /clearlag, /ecl reload, etc.)
+# For now: pure loading + banner ✅
+
+# Optional (but recommended): soft-depend for common libs (none yet)
+# softdepend: [PlaceholderAPI, Vault]name: EpicClearLag
